@@ -1,9 +1,9 @@
 # Read about fixtures at http://api.rubyonrails.org/classes/ActiveRecord/FixtureSet.html
 
 one:
-  given: MyString
-  family: MyString
+  given: John
+  family: Doe
 
 two:
-  given: MyString
-  family: MyString
+  given: Jane
+  family: Doe

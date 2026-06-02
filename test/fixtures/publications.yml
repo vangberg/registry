@@ -5,9 +5,8 @@ one:
   journal: MyString
   journal_loc: MyString
   journal_date: 2019-04-11
-  doi: MyString
+  doi: doi1
   url: MyString
-  type: 
   crossref_json: MyString
 
 two:
@@ -15,7 +14,6 @@ two:
   journal: MyString
   journal_loc: MyString
   journal_date: 2019-04-11
-  doi: MyString
+  doi: doi2
   url: MyString
-  type: 
   crossref_json: MyString

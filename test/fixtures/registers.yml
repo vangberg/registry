@@ -1,7 +1,7 @@
 # Read about fixtures at https://api.rubyonrails.org/classes/ActiveRecord/FixtureSet.html
 
 one:
-  accession: MyString
+  accession: Accession1
   user: one
   validated_by: 1
   submitted: false
@@ -9,7 +9,7 @@ one:
   publication: one
 
 two:
-  accession: MyString
+  accession: Accession2
   user: two
   validated_by: 1
   submitted: false
